@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+playwright
+playwright-stealth
+pandas
+openpyxl
+python-multipart
+python-dotenv
+googlesearch-python
